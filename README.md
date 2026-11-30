@@ -1,7 +1,7 @@
 # TAIDE Case Manager（TAIDE 個管師）
 
 **Academia Sinica, Research Center for Information Technology Innovation (CITI)**
-Question-answering assistant for hospital medical case managers, developed with Prof. Frank Yeong-Sung Lin for a Veterans General Hospital project.
+Oncology patient-education assistant for medical case managers, a research collaboration with Taichung Veterans General Hospital, advised by Dr. Chiu-Han Hsiao (Jul 2024 – Jul 2025).
 
 > This repository is a project report plus the code for the part I built: the **feedback store**, which keeps rated answers in a vector database and feeds the good ones back into retrieval. The team's full pipeline and the hospital's patient-education documents stay private.
 
