@@ -1,0 +1,47 @@
+[
+  {
+    "query": "高血壓病人平常需要注意什麼？",
+    "retrieved_chunks": [
+      "高血壓患者應控制鹽分攝取，每日不超過6克。",
+      "應每日測量血壓並記錄，配合醫囑按時服藥。"
+    ],
+    "chunk_ids": [
+      "health_doc1_chunk2",
+      "health_doc3_chunk4"
+    ],
+    "prompt_used": "Q: 高血壓病人平常需要注意什麼？\nA:",
+    "response": "高血壓患者應控制飲食、減少鹽分攝取、維持適度運動，並依照醫囑定時服藥與量測血壓。",
+    "reward_score": 5,
+    "retriever_metadata":""
+  },
+  {
+    "query": "糖尿病患者為什麼要控制碳水化合物？",
+    "retrieved_chunks": [
+      "碳水化合物會迅速影響血糖濃度，過量攝取可能導致血糖飆升。",
+      "建議採取低GI飲食，有助穩定血糖。"
+    ],
+    "chunk_ids": [
+      "diabetes_doc2_chunk1",
+      "diabetes_doc2_chunk6"
+    ],
+    "prompt_used": "Q: 糖尿病患者為什麼要控制碳水化合物？\nA:",
+    "response": "碳水化合物會直接影響血糖，糖尿病患者若攝取過量，容易造成血糖不穩，應選擇低GI的食物並分配好三餐比例。",
+    "reward_score": 5,
+    "retriever_metadata": ""
+  },
+  {
+    "query": "感冒跟流感有什麼差別？",
+    "retrieved_chunks": [
+      "感冒通常症狀較輕，如喉嚨痛、流鼻水。",
+      "流感則可能引起高燒、全身痠痛及嚴重疲倦，傳染力強。"
+    ],
+    "chunk_ids": [
+      "edu_doc5_chunk3",
+      "edu_doc5_chunk6"
+    ],
+    "prompt_used": "Q: 感冒跟流感有什麼差別？\nA:",
+    "response": "感冒和流感的症狀相似，但流感症狀較嚴重且發病迅速，常伴隨高燒與肌肉痠痛，且併發症風險較高。",
+    "reward_score": 5,
+    "retriever_metadata":""
+  }
+]
